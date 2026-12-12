@@ -1,0 +1,31 @@
+{
+  "status": "synthetic example, not a quote, completed job, or proof of actual payout",
+  "job": "example-job-01",
+  "zone": "Example Pilot Zone",
+  "state": {
+    "work": "complete in example",
+    "disposal": "accepted in example",
+    "payout": "settled in example"
+  },
+  "weight_kg": 24,
+  "ledger": {
+    "currency": "fictional units",
+    "minor_units": true,
+    "outflows": {
+      "crew": 6200,
+      "pickup": 1900,
+      "verification": 800,
+      "scout": 400,
+      "supplies": 500,
+      "processing": 200
+    },
+    "total": 10000
+  },
+  "public_receipt_does_not_include": [
+    "exact site pin",
+    "crew identity",
+    "raw proof files",
+    "wallet or payment identifiers"
+  ],
+  "synthetic": true
+}
