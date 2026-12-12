@@ -1,0 +1,99 @@
+{
+  "example_only": true,
+  "note": "Integer test units for arithmetic only. No actual currency, wages, crew, venue or provider.",
+  "job_id": "DEMO-02A",
+  "counting_unit": "tagged bags",
+  "observations": {
+    "crew_staged": 3,
+    "hauler_picked_up": 3,
+    "receiver_accepted": 3,
+    "receiver_refused": 0
+  },
+  "funding": {
+    "received": 12000
+  },
+  "ledger": [
+    {
+      "id": "D-01",
+      "type": "crew",
+      "approved": 6500,
+      "settled": 6500,
+      "unpaid": 0
+    },
+    {
+      "id": "D-02",
+      "type": "haul",
+      "approved": 2000,
+      "settled": 2000,
+      "unpaid": 0
+    },
+    {
+      "id": "D-03",
+      "type": "disposal",
+      "approved": 1000,
+      "settled": 1000,
+      "unpaid": 0
+    },
+    {
+      "id": "D-04",
+      "type": "field verification",
+      "approved": 750,
+      "settled": 0,
+      "unpaid": 750
+    },
+    {
+      "id": "D-05",
+      "type": "payment fees",
+      "approved": 100,
+      "settled": 100,
+      "unpaid": 0
+    }
+  ],
+  "totals": {
+    "settled_outflows": 9600,
+    "approved_unpaid": 750,
+    "unused_held": 1650,
+    "difference": 0
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "state": "funding_received"
+    },
+    {
+      "seq": 2,
+      "state": "crew_accepted"
+    },
+    {
+      "seq": 3,
+      "state": "cleaned"
+    },
+    {
+      "seq": 4,
+      "state": "picked_up"
+    },
+    {
+      "seq": 5,
+      "state": "accepted_at_disposal"
+    },
+    {
+      "seq": 6,
+      "state": "independently_reviewed"
+    },
+    {
+      "seq": 7,
+      "state": "crew_payout_issued",
+      "payable_id": "D-01"
+    },
+    {
+      "seq": 8,
+      "state": "crew_payout_settled",
+      "payable_id": "D-01"
+    }
+  ],
+  "status": {
+    "crew_pay": "settled",
+    "whole_job_finances": "open: verification payable outstanding",
+    "public_release": "not approved: fictional fixture"
+  }
+}
