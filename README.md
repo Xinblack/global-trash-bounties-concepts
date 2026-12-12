@@ -4,6 +4,8 @@ Public product and operations concepts for a civic cleanup marketplace. This ind
 
 **Start here:** [Volume 1 — A cleanup you can prove](volumes/01-a-cleanup-you-can-prove.md)
 
+- [Volume 2 — From pin to payout](volumes/02-from-pin-to-payout.md)
+- [Nouakchott pilot workbook](playbooks/nouakchott-pilot-workbook.md)
 - [Field and data specification](volumes/01-a-cleanup-you-can-prove.md#the-system-behind-the-simple-screen)
 - [City test playbook](playbooks/city-test.md)
 - [Sponsor, impact-investor and city inquiry drafts](outreach/outreach-drafts.md)
